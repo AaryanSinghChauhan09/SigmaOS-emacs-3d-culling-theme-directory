@@ -1,6 +1,6 @@
 # SigmaOS-emacs-3d-culling-theme-directory Component Wiki
 
-GitHub description is a placeholder; component scope remains unclassified
+Emacs 3D culling theme directory
 
 ## Component contract
 
