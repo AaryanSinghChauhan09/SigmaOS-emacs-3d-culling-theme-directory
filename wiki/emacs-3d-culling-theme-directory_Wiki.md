@@ -1,6 +1,6 @@
 # SigmaOS-emacs-3d-culling-theme-directory Component Wiki
 
-Emacs 3D culling theme directory
+Emacs 3D culling theme directory — asset-registry scaffold; theme content implementation pending
 
 ## Component contract
 
