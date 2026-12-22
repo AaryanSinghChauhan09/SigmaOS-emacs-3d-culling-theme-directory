@@ -4,7 +4,7 @@ Emacs 3D culling theme directory
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-emacs-3d-culling-theme-directory`
 - **Maturity:** Implemented
 - **Language:** rust
 
